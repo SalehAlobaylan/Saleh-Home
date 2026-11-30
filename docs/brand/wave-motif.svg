@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Fluid Layered Wave Motif — Turquoise-First">
+  <defs>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="220" rx="12"/>
+    </clipPath>
+    <linearGradient id="turqWash" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#40E0D0" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#40E0D0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0B7A75" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="tealWash" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B7A75" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#40E0D0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0B7A75" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="terraWash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D98A4E" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#EBDCC3" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Sunlit Ivory Canvas -->
+    <rect width="1200" height="220" fill="#FDF4E3"/>
+
+    <!-- Warm Sand Base Swell -->
+    <path d="M0,115 C180,45 340,165 540,110 C740,55 920,160 1200,85 L1200,220 L0,220 Z" fill="#EBDCC3" fill-opacity="0.85"/>
+
+    <!-- Primary Electric Turquoise Translucent Wave (Leading Layer) -->
+    <path d="M0,38 C170,10 310,125 500,72 C690,18 850,130 1050,62 C1120,38 1170,42 1200,52 L1200,220 L0,220 Z" fill="url(#turqWash)"/>
+
+    <!-- Deep Sunlit Teal Sweeping Undercurrent -->
+    <path d="M0,155 C210,85 360,185 560,122 C760,58 930,175 1200,112 L1200,220 L0,220 Z" fill="url(#tealWash)" fill-opacity="0.72"/>
+
+    <!-- Desert Terracotta Organic Ribbon Counterbalance -->
+    <path d="M460,220 C590,105 710,32 885,78 C1015,112 1095,155 1200,96 L1200,220 Z" fill="url(#terraWash)"/>
+
+    <!-- Soft Sunlit Ivory Translucent Veil -->
+    <path d="M0,192 C230,135 420,210 660,152 C860,104 1030,188 1200,148 L1200,220 L0,220 Z" fill="#FDF4E3" fill-opacity="0.62"/>
+
+    <!-- Crisp Electric Turquoise Highlight Crest -->
+    <path d="M0,88 C140,142 290,52 465,118 C640,184 820,64 1015,134 C1095,162 1155,148 1200,132 L1200,164 C1145,180 1080,192 995,162 C815,96 645,212 460,148 C295,90 155,172 0,124 Z" fill="#40E0D0" fill-opacity="0.52"/>
+  </g>
+</svg>
