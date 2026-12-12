@@ -14,3 +14,4 @@ node_modules/
 # Pending local-only repos (vault/web/docs without remotes yet) are
 # reported by scripts/status.sh; their file contents must never be
 # added directly to the Saleh-Home history.
+repos/saleh-home-ui/
