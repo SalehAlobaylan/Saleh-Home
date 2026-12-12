@@ -18,3 +18,6 @@
 	path = repos/knowledge-web
 	url = git@github.com:SalehAlobaylan/knowledge-web.git
 	branch = main
+[submodule "repos/saleh-home-ui"]
+	path = repos/saleh-home-ui
+	url = git@github.com:SalehAlobaylan/saleh-home-ui.git
